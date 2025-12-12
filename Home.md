@@ -1,1 +1,2 @@
-Welcome to the JapanTokyoWorkersVaccine wiki!
+ぜひ、コードもごらんください。ダウンロードして使えます。
+コードは、マニュアルではなく、プログラムしたものなので、かならず、守ってください。
