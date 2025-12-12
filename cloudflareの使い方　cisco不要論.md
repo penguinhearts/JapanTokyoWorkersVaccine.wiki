@@ -1,4 +1,4 @@
-"https://github.com/penguinhearts/JapanTokyoWorkersVaccine/wiki/cloudflare%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%80cisco%E4%B8%8D%E8%A6%81%E8%AB%96"を解説をChatGPTのプロンプトに入力だ!!
+`"https://github.com/penguinhearts/JapanTokyoWorkersVaccine/wiki/cloudflare%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%80cisco%E4%B8%8D%E8%A6%81%E8%AB%96"を解説をChatGPTのプロンプトに入力だ!!`
 
 
 |ᘏ⑅ᘏ .⸒⸒
